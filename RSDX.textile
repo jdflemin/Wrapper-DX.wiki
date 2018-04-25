@@ -1,7 +1,7 @@
 Welcome to the RadialSparkDX wiki!
 
 During first iteration development this is a living wiki!
-<h3> Still am reviewing all flags </h3
+<h3> Still am reviewing all flags </h3>
 Wrapped commands
 ***
 sfdx force:org:create -u <alias>
@@ -12,6 +12,7 @@ sfdx force:org:open -u <alias>
 sfdx force:mdapi:convert -r <path to source>
 sfdx force:mdapi:deploy (still need to review all flags)
 sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
+***
 
 
 
