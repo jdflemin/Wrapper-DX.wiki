@@ -1,7 +1,7 @@
 Welcome to the RadialSparkDX wiki!
 
 During first iteration development this is a living wiki!
-<h3> Still am reviewing all flags </h3>
+<h3> Still reviewing all flags </h3>
 
 ***
 
