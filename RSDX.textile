@@ -91,7 +91,7 @@ only need npm install
 
 Our Syntax for cli usage
 
-rsdx <action> <type> <nameOfClass/Trigger/Username/alias IF more than one thing then flags (order independent)>
+rsdx <action> <type> <name IF more than one thing then flags (order independent)>
 
 * rsdx create class <ClassName>
 ** sfdx force:apex:class:create -n <MyClass>
