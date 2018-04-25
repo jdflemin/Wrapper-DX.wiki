@@ -6,64 +6,99 @@ During first iteration development this is a living wiki!
 ***
 
 <h6>Wrapped commands</h6>
-sfdx force:org:create -u <alias>
-sfdx force:org:list
-sfdx force:org:delete -u <alias>
-sfdx force:org:open -u <alias>
+1 - sfdx force:org:create -u <alias>
+1 - sfdx force:org:list
+1 - sfdx force:org:delete -u <alias>
+1 - sfdx force:org:open -u <alias>
 
-sfdx force:mdapi:convert -r <path to source>
-sfdx force:mdapi:deploy (still need to review all flags)
-sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
+1 - sfdx force:mdapi:convert -r <path to source>
+1 - sfdx force:mdapi:deploy (still need to review all flags)
+1 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
 
-sfdx force:alias:list
+2 - sfdx force:alias:list
 
-sfdx force:apex:class:create
-sfdx force:apex:execute
-sfdx force:apex:log:get
-sfdx force:apex:log:list
-sfdx force:apex:log:tail
-sfdx force:apex:test:report
-sfdx force:apex:test:run
-sfdx force:apex:trigger:create
+1 - sfdx force:apex:class:create
+2 - sfdx force:apex:execute
+2 - sfdx force:apex:log:get
+2 - sfdx force:apex:log:list
+2 - sfdx force:apex:log:tail
+1 - sfdx force:apex:test:report
+1 - sfdx force:apex:test:run
+1 - sfdx force:apex:trigger:create
 
-sfdx force:auth:jwt:grant
-sfdx force:auth:logout
-sfdx force:auth:sfdxurl:store
-sfdx force:auth:web:login
+2 - sfdx force:auth:jwt:grant
+2 - sfdx force:auth:logout
+2 - sfdx force:auth:sfdxurl:store
+1 - sfdx force:auth:web:login
 
-sfdx force:config:get
-sfdx force:config:list
-sfdx force:config:set
+1 - sfdx force:config:get
+1 - sfdx force:config:list
+1 - sfdx force:config:set
 
-sfdx force:data:bulk:delete
-sfdx force:data:bulk:status
-sfdx force:data:bulk:upsert
-sfdx force:data:record:create
-sfdx force:data:record:delete
-sfdx force:data:record:get
-sfdx force:data:record:update
-sfdx force:data:soql:query
-sfdx force:data:tree:export
-sfdx force:data:tree:import
+1.5 - sfdx force:data:bulk:delete
+1.5 - sfdx force:data:bulk:status
+1.5 - sfdx force:data:bulk:upsert
+1.5 - sfdx force:data:record:create
+1.5 - sfdx force:data:record:delete
+1.5 - sfdx force:data:record:get
+1.5 - sfdx force:data:record:update
+1 - sfdx force:data:soql:query
+1 - sfdx force:data:tree:export
+1 - sfdx force:data:tree:import
 
-sfdx force:doc:commands:display
-sfdx force:doc:commands:list
+1.5 - sfdx force:doc:commands:display
+1.5 - sfdx force:doc:commands:list
 
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
-sfdx force:lightning:
+1 - sfdx force:lightning:app:create
+1 - sfdx force:lightning:componet:create
+1 - sfdx force:lightning:event:create
+1.5 - sfdx force:lightning:interface:create
+1.5 - sfdx force:lightning:lint
+1.5 - sfdx force:lightning:test:create
+1.5 - sfdx force:lightning:test:install
+1.5 - sfdx force:lightning:test:run
 
+1 - sfdx force:limits:api:display
 
-How to use
-if link is needed we will make a command that is called something like 
-rsdx setupCLI (npm install and npm link)
+1 - sfdx force:package:install
+1 - sfdx force:package:install:get
+1 - sfdx force:package:installed:list
+2 - sfdx force:package:uninstall
+2 - sfdx force:package:uninstall:get
+
+1 - sfdx force:project:create
+1 - sfdx force:project:upgrade
+
+2 - sfdx force:schema:sobject:describe
+2 - sfdx force:schema:sobject:list
+
+1 - sfdx force:source:convert
+2 - sfdx force:source:open
+1 - sfdx force:source:pull
+1 - sfdx force:source:push
+1 - sfdx force:source:status
+
+2 - sfdx force:user:create
+1 - sfdx force:user:display
+2 - sfdx force:user:list
+1 - sfdx force:user:password:generate
+2 - sfdx force:user:perset:assign
+
+package1
+pacakag2(beta)
+
+only need npm install
 
 Our Syntax for cli usage
 
+rsdx <action> <type> <nameOfClass/Trigger/Username/alias IF more than one thing then flags (order independent)>
+
+rsdx create class <ClassName>
+    sfdx force:apex:class:create -n <MyClass>
+
+rsdx list orgs
+    sfdx force:org:list
+
+rsdx display user <username>
+    sfdx force:user:display -u <username>
 
