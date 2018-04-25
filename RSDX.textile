@@ -93,11 +93,11 @@ Our Syntax for cli usage
 
 rsdx <action> <type> <name IF more than one thing then flags (order independent)>
 
-* rsdx create class <ClassName>
-** sfdx force:apex:class:create -n <MyClass>
+* rsdx create class ClassName
+** sfdx force:apex:class:create -n ClassName
 
 * rsdx list orgs
 ** sfdx force:org:list
 
-* rsdx display user <username>
-** sfdx force:user:display -u <username>
+* rsdx display user username
+** sfdx force:user:display -u username
