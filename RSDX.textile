@@ -2,26 +2,62 @@ Welcome to the RadialSparkDX wiki!
 
 During first iteration development this is a living wiki!
 <h3> Still am reviewing all flags </h3>
-Wrapped commands
 
 ***
 
+<h6>Wrapped commands</h6>
 sfdx force:org:create -u <alias>
 sfdx force:org:list
 sfdx force:org:delete -u <alias>
 sfdx force:org:open -u <alias>
 
-***
-
 sfdx force:mdapi:convert -r <path to source>
 sfdx force:mdapi:deploy (still need to review all flags)
 sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
 
+sfdx force:alias:list
 
+sfdx force:apex:class:create
+sfdx force:apex:execute
+sfdx force:apex:log:get
+sfdx force:apex:log:list
+sfdx force:apex:log:tail
+sfdx force:apex:test:report
+sfdx force:apex:test:run
+sfdx force:apex:trigger:create
 
+sfdx force:auth:jwt:grant
+sfdx force:auth:logout
+sfdx force:auth:sfdxurl:store
+sfdx force:auth:web:login
 
+sfdx force:config:get
+sfdx force:config:list
+sfdx force:config:set
 
+sfdx force:data:bulk:delete
+sfdx force:data:bulk:status
+sfdx force:data:bulk:upsert
+sfdx force:data:record:create
+sfdx force:data:record:delete
+sfdx force:data:record:get
+sfdx force:data:record:update
+sfdx force:data:soql:query
+sfdx force:data:tree:export
+sfdx force:data:tree:import
 
+sfdx force:doc:commands:display
+sfdx force:doc:commands:list
+
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
+sfdx force:lightning:
 
 
 How to use
@@ -29,7 +65,5 @@ if link is needed we will make a command that is called something like
 rsdx setupCLI (npm install and npm link)
 
 Our Syntax for cli usage
-
-
 
 
