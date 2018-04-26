@@ -8,6 +8,8 @@ During first iteration development this is a living wiki!
 WHEN WRAP IS DONE
 -do a strikethrough-
 
+the 📦 is colon package colon
+
 <h5>Wrapped commands</h5>
 1 - sfdx force:org:create -u <alias>
 1 - sfdx force:project:create
