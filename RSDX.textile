@@ -12,10 +12,10 @@ the 📦 is colon package colon
 
 <h5>Wrapped commands</h5>
 -1 - sfdx force:org:create -u <alias>-
-1 - sfdx force:project:create
-1 - sfdx force:lightning:app:create
-1 - sfdx force:lightning:componet:create
-1 - sfdx force:lightning:event:create
+-1 - sfdx force:project:create-
+-1 - sfdx force:lightning:app:create-
+-1 - sfdx force:lightning:componet:create-
+-1 - sfdx force:lightning:event:create-
 -1 - sfdx force:apex:trigger:create-
 -1 - sfdx force:apex:class:create-
 
