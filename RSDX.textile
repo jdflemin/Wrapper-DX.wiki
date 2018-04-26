@@ -1,40 +1,46 @@
 Welcome to the RadialSparkDX wiki!
 
 During first iteration development this is a living wiki!
-<h3> Still reviewing all flags </h3>
+<h2> Still reviewing all flags </h2>
 
 ***
 
-<h6>Wrapped commands</h6>
-1 - sfdx force:org:create -u <alias>
+<h5>Wrapped commands</h5>
+~1 - sfdx force:org:create -u <alias>~
 1 - sfdx force:org:list
 1 - sfdx force:org:delete -u <alias>
 1 - sfdx force:org:open -u <alias>
-
 1 - sfdx force:mdapi:convert -r <path to source>
 1 - sfdx force:mdapi:deploy (still need to review all flags)
 1 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
-
-2 - sfdx force:alias:list
-
 1 - sfdx force:apex:class:create
-2 - sfdx force:apex:execute
-2 - sfdx force:apex:log:get
-2 - sfdx force:apex:log:list
-2 - sfdx force:apex:log:tail
 1 - sfdx force:apex:test:report
 1 - sfdx force:apex:test:run
 1 - sfdx force:apex:trigger:create
-
-2 - sfdx force:auth:jwt:grant
-2 - sfdx force:auth:logout
-2 - sfdx force:auth:sfdxurl:store
-1 - sfdx force:auth:web:login
-
 1 - sfdx force:config:get
 1 - sfdx force:config:list
 1 - sfdx force:config:set
-
+1 - sfdx force:auth:web:login
+1 - sfdx force:auth:web:login
+1 - sfdx force:data:soql:query
+1 - sfdx force:data:tree:export
+1 - sfdx force:data:tree:import
+1 - sfdx force:lightning:app:create
+1 - sfdx force:lightning:componet:create
+1 - sfdx force:lightning:event:create
+1 - sfdx force:limits:api:display
+1 - sfdx force:package:install
+1 - sfdx force:package:install:get
+1 - sfdx force:package:installed:list
+1 - sfdx force:project:create
+1 - sfdx force:project:upgrade
+1 - sfdx force:source:pull
+1 - sfdx force:source:push
+1 - sfdx force:source:status
+1 - sfdx force:source:convert
+1 - sfdx force:user:password:generate
+1 - sfdx force:user:display
+***
 1.5 - sfdx force:data:bulk:delete
 1.5 - sfdx force:data:bulk:status
 1.5 - sfdx force:data:bulk:upsert
@@ -42,52 +48,34 @@ During first iteration development this is a living wiki!
 1.5 - sfdx force:data:record:delete
 1.5 - sfdx force:data:record:get
 1.5 - sfdx force:data:record:update
-1 - sfdx force:data:soql:query
-1 - sfdx force:data:tree:export
-1 - sfdx force:data:tree:import
-
 1.5 - sfdx force:doc:commands:display
 1.5 - sfdx force:doc:commands:list
-
-1 - sfdx force:lightning:app:create
-1 - sfdx force:lightning:componet:create
-1 - sfdx force:lightning:event:create
 1.5 - sfdx force:lightning:interface:create
 1.5 - sfdx force:lightning:lint
 1.5 - sfdx force:lightning:test:create
 1.5 - sfdx force:lightning:test:install
 1.5 - sfdx force:lightning:test:run
-
-1 - sfdx force:limits:api:display
-
-1 - sfdx force:package:install
-1 - sfdx force:package:install:get
-1 - sfdx force:package:installed:list
+***
 2 - sfdx force:package:uninstall
 2 - sfdx force:package:uninstall:get
-
-1 - sfdx force:project:create
-1 - sfdx force:project:upgrade
-
 2 - sfdx force:schema:sobject:describe
 2 - sfdx force:schema:sobject:list
-
-1 - sfdx force:source:convert
 2 - sfdx force:source:open
-1 - sfdx force:source:pull
-1 - sfdx force:source:push
-1 - sfdx force:source:status
-
 2 - sfdx force:user:create
-1 - sfdx force:user:display
 2 - sfdx force:user:list
-1 - sfdx force:user:password:generate
 2 - sfdx force:user:perset:assign
+2 - sfdx force:alias:list
+2 - sfdx force:apex:execute
+2 - sfdx force:apex:log:get
+2 - sfdx force:apex:log:list
+2 - sfdx force:apex:log:tail
+2 - sfdx force:auth:jwt:grant
+2 - sfdx force:auth:logout
+2 - sfdx force:auth:sfdxurl:store
 
-package1
-pacakag2(beta)
-
-only need npm install
+package1 (look into during 1.5 or 2)
+pacakag2(beta) (look into during 1.5 or 2)
+shape (still in pilot i think) (look into during 1.5 or 2)
 
 Our Syntax for cli usage
 
