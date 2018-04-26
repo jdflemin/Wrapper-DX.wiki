@@ -10,40 +10,63 @@ WHEN WRAP IS DONE
 
 <h5>Wrapped commands</h5>
 1 - sfdx force:org:create -u <alias>
-1 - sfdx force:org:list
-1 - sfdx force:org:delete -u <alias>
-1 - sfdx force:org:open -u <alias>
-1 - sfdx force:mdapi:convert -r <path to source>
-1 - sfdx force:mdapi:deploy (still need to review all flags)
-1 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
-1 - sfdx force:apex:class:create
-1 - sfdx force:apex:test:report
-1 - sfdx force:apex:test:run
-1 - sfdx force:apex:trigger:create
-1 - sfdx force:config:get
-1 - sfdx force:config:list
-1 - sfdx force:config:set
-1 - sfdx force:auth:web:login
-1 - sfdx force:auth:web:login
-1 - sfdx force:data:soql:query
-1 - sfdx force:data:tree:export
-1 - sfdx force:data:tree:import
+1 - sfdx force:project:create
 1 - sfdx force:lightning:app:create
 1 - sfdx force:lightning:componet:create
 1 - sfdx force:lightning:event:create
-1 - sfdx force:limits:api:display
-1 - sfdx force:package:install
-1 - sfdx force:package:install:get
+1 - sfdx force:apex:trigger:create
+1 - sfdx force:apex:class:create
+
+1 - sfdx force:org:list
+1 - sfdx force:config:list
 1 - sfdx force:package:installed:list
-1 - sfdx force:project:create
-1 - sfdx force:project:upgrade
-1 - sfdx force:source:pull
-1 - sfdx force:source:push
-1 - sfdx force:source:status
+
+1 - sfdx force:apex:test:run
+
+1 - sfdx force:auth:web:login
+
+1 - sfdx force:config:get
+1 - sfdx force:package:install:get
+
+1 - sfdx force:mdapi deploy (still need to review all flags)
+
 1 - sfdx force:source:convert
-1 - sfdx force:user:password:generate
+1 - sfdx force:mdapi:convert -r <path to source>
+
+1 - sfdx force:org:delete -u <alias>
+
+1 - sfdx force:org:open -u <alias>
+
+1 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
+
 1 - sfdx force:user:display
+1 - sfdx force:limits:api:display
+
+1 - sfdx force:package:install
+
+1 - sfdx force:config:set
+
+1 - sfdx force:user:password:generate
+
+1 - sfdx force:source:status
+
+1 - sfdx force:source:push
+
+1 - sfdx force:source:pull
+
+1 - sfdx force:project:upgrade
+
+1 - sfdx force:data:tree:import
+
+1 - sfdx force:data:tree:export
+
+1 - sfdx force:data:soql:query
+
+1 - sfdx force:apex:test:report
+
+
 ***
+
 1.5 - sfdx force:data:bulk:delete
 1.5 - sfdx force:data:bulk:status
 1.5 - sfdx force:data:bulk:upsert
@@ -58,7 +81,7 @@ WHEN WRAP IS DONE
 1.5 - sfdx force:lightning:test:create
 1.5 - sfdx force:lightning:test:install
 1.5 - sfdx force:lightning:test:run
-***
+
 2 - sfdx force:package:uninstall
 2 - sfdx force:package:uninstall:get
 2 - sfdx force:schema:sobject:describe
