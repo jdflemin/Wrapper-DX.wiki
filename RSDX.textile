@@ -29,6 +29,7 @@ the 📦 is colon package colon
 
 1 - sfdx force:config:get
 1 - sfdx force:package:install:get
+1 - sfdx force:source:status (getting status)
 
 1 - sfdx force:mdapi deploy (still need to review all flags)
 
@@ -49,8 +50,6 @@ the 📦 is colon package colon
 1 - sfdx force:config:set
 
 1 - sfdx force:user:password:generate
-
-1 - sfdx force:source:status
 
 1 - sfdx force:source:push
 
