@@ -38,7 +38,7 @@ the 📦 is colon package colon
 
 1.2 - sfdx force:org:delete -u <alias>
 
-1.2 - sfdx force:org:open -u <alias>
+-1.2 - sfdx force:org:open -u <alias>-
 
 1.2 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
 
