@@ -51,9 +51,9 @@ the 📦 is colon package colon
 
 1.2 - sfdx force:user:password:generate
 
-1.2 - sfdx force:source:push
+-1.2 - sfdx force:source:push-
 
-1.2 - sfdx force:source:pull
+-1.2 - sfdx force:source:pull-
 
 1 - sfdx force:project:upgrade
 
