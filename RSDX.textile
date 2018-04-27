@@ -49,7 +49,7 @@ the 📦 is colon package colon
 
 -1.2 - sfdx force:config:set-
 
-1.2 - sfdx force:user:password:generate
+-1.2 - sfdx force:user:password:generate-
 
 -1.2 - sfdx force:source:push-
 
