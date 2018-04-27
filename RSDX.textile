@@ -40,7 +40,7 @@ the 📦 is colon package colon
 
 -1.2 - sfdx force:org:open -u <alias>-
 
-1.2 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)
+-1.2 - sfdx force:mdapi:retrieve -s -r <file/path/toPlace> -u <username> -p '<nameOfPackage>' (need to review all flags)-
 
 -1.2 - sfdx force:user:display-
 -1.2 - sfdx force:limits:api:display-
