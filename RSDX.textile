@@ -55,15 +55,15 @@ the 📦 is colon package colon
 
 -1.2 - sfdx force:source:pull-
 
-1 - sfdx force:project:upgrade
+-1 - sfdx force:project:upgrade-
 
-1 - sfdx force:data:tree:import
+-1 - sfdx force:data:tree:import-
 
-1 - sfdx force:data:tree:export
+-1 - sfdx force:data:tree:export-
 
-1 - sfdx force:data:soql:query
+-1 - sfdx force:data:soql:query-
 
-1 - sfdx force:apex:test:report
+-1 - sfdx force:apex:test:report-
 
 
 ***
