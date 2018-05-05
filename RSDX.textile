@@ -21,7 +21,7 @@ the 📦 is colon package colon
 
 -1.1 - sfdx force:org:list-
 -1.1 - sfdx force:config:list-
-1.1 - sfdx force:package:installed:list
+-1.1 - sfdx force:package:installed:list-----------
 
 1.1 - sfdx force:apex:test:run
 
