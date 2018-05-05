@@ -31,7 +31,7 @@ the 📦 is colon package colon
 1.1 - sfdx force:package:install:get
 1.1 - sfdx force:source:status (getting status)
 
-1.1 - sfdx force:mdapi deploy (still need to review all flags)
+--1.1 - sfdx force:mdapi deploy (still need to review all flags)--------
 
 1.1 - sfdx force:source:convert
 1.1 - sfdx force:mdapi:convert -r <path to source>
